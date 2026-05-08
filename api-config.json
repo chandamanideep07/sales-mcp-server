@@ -1,0 +1,19 @@
+{
+  "serverName": "Sales MCP Server",
+  "version": "1.0.0",
+  "basePath": "/odata/v4/sales",
+  "tools": [
+    {
+      "name": "getSalesOrders",
+      "description": "Fetch sales orders by status"
+    },
+    {
+      "name": "createSalesOrder",
+      "description": "Create a new sales order"
+    },
+    {
+      "name": "checkCustomerCredit",
+      "description": "Check customer credit limit"
+    }
+  ]
+}

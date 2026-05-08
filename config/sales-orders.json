@@ -1,0 +1,12 @@
+{
+  "name": "sales-orders",
+  "description": "Configuration for Sales Order MCP tools",
+  "entities": [
+    "SalesOrders",
+    "SalesOrderItems"
+  ],
+  "actions": [
+    "getSalesOrders",
+    "createSalesOrder"
+  ]
+}

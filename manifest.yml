@@ -1,0 +1,10 @@
+---
+applications:
+  - name: sales-mcp-server
+    memory: 256M
+    disk_quota: 512M
+    instances: 1
+    buildpacks:
+      - nodejs_buildpack
+    command: npm start
+    random-route: true

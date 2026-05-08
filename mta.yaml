@@ -1,0 +1,15 @@
+_schema-version: "3.2"
+ID: sales-mcp-server
+version: 1.0.0
+
+modules:
+  - name: sales-mcp-server
+    type: nodejs
+    path: .
+    parameters:
+      memory: 256M
+      disk-quota: 512M
+    provides:
+      - name: sales-mcp-server-api
+        properties:
+          url: ${default-url}

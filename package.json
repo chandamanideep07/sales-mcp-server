@@ -1,0 +1,37 @@
+{
+  "name": "sales-mcp-server",
+  "version": "1.0.0",
+  "description": "Sales MCP Server using SAP CAP for BTP",
+  "main": "srv/sales-service.js",
+  "scripts": {
+    "start": "cds run",
+    "watch": "cds watch",
+    "build": "cds build",
+    "deploy": "cf push",
+    "client": "node client.js",
+    "ui": "node ui-server.js"
+  },
+  "dependencies": {
+    "@sap/cds": "^9.9.1",
+    "@cap-js/sqlite": "^2.4.0",
+    "express": "^5.2.1",
+    "axios": "^1.8.4",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^9.9.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      }
+    }
+  }
+}

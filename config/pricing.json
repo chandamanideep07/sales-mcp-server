@@ -1,0 +1,12 @@
+{
+  "name": "pricing",
+  "description": "Pricing configuration",
+  "entities": [
+    "Products"
+  ],
+  "fields": [
+    "price",
+    "currency",
+    "stock"
+  ]
+}

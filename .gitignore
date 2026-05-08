@@ -1,0 +1,11 @@
+node_modules/
+gen/
+.env
+default-env.json
+db.sqlite
+.DS_Store
+.env
+.env.example
+node_modules/
+gen/
+db.sqlite

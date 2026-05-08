@@ -1,0 +1,10 @@
+{
+  "name": "customer",
+  "description": "Customer master data configuration",
+  "entities": [
+    "Customers"
+  ],
+  "actions": [
+    "checkCustomerCredit"
+  ]
+}
